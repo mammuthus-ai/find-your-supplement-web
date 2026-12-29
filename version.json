@@ -1,8 +1,8 @@
 {
   "ios": {
-    "latest": "1.9.0",
+    "latest": "2.0.0",
     "minRequired": "1.2.0",
-    "notes": "Pro plans and monthly lab and DNA readings"
+    "notes": "New look, plus My cabinet for Pro"
   },
   "android": {
     "latest": "2.0.0",
