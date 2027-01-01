@@ -1,7 +1,18 @@
 {
- "generated": "2026-12-29",
- "count": 51,
+ "generated": "2027-01-01",
+ "count": 52,
  "articles": [
+  {
+   "slug": "do-i-need-calcium-supplement",
+   "url": "https://findyoursupplement.com/blog/do-i-need-calcium-supplement/",
+   "title": "Should You Take a Calcium Supplement? Why Food Usually Comes First",
+   "description": "Should I take a calcium supplement? In large trials of adults over 50, calcium pills did little for fracture risk, and calcium with vitamin D raised the risk of kidney stones. Here's how much calcium you need, who may fall short, and how to choose a form if food isn't enough.",
+   "category": "Guides",
+   "categoryColor": "#2563eb",
+   "readTime": "4 min read",
+   "date": "2027-01-01",
+   "image": "https://findyoursupplement.com/images/blog/do-i-need-calcium-supplement-hero.jpg"
+  },
   {
    "slug": "zinc-for-acne",
    "url": "https://findyoursupplement.com/blog/zinc-for-acne/",
